@@ -2,6 +2,12 @@
  * Globals
  */
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 
 /* Custom default button */
 .btn-light,
@@ -21,14 +27,37 @@ body {
   box-shadow: inset 0 0 5rem rgba(0, 0, 0, .5);
 }
 
-.cover-container {
-  max-width: 42em;
-}
-
-
 /*
  * Header
  */
+
+ .banner-wrap {
+  background-image: url("./assets/portfolio.jpeg"); 
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center top;
+  position: relative;
+  height: 100vh;               /* make sure it fills the viewport */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+.overlay {
+  z-index: 2;
+  height: 100%;
+  width: 100%;
+  background: black;
+  position: absolute;
+  top: 0;
+  opacity: 60%;
+}
+.banner-wrap > main {
+  position: relative;
+  z-index: 3; /* content sits on top of overlay */
+  text-align: center;
+  color: white;
+}
 
 .nav-masthead .nav-link {
   color: rgba(255, 255, 255, .5);
@@ -47,4 +76,14 @@ body {
 .nav-masthead .active {
   color: #fff;
   border-bottom-color: #fff;
+}
+
+header {
+  background: black;
+}
+
+.scrolling {
+  background: black;
+  opacity: 0.9;
+  transition: all 0.5s;
 }
